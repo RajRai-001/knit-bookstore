@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogue - KNIT Online Bookstore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="catalogue">
+  <div class="header">
+    <a href="index.html"><img src="images/logo_college1.png" alt="KNIT Logo" class="logo"></a>
+    <h1 class="header-title">KAMLA NEHRU INSTITUTE OF TECHNOLOGY</h1>
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="registration.html">Registration</a>
+    <a href="catalogue.html" class="active">Catalogue</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+
+  <div class="container">
+    <div class="sidebar">
+      <ul>
+        <li><a href="#" class="dept-link active" data-dept="CSE">CSE</a></li>
+        <li><a href="#" class="dept-link" data-dept="ECE">ECE</a></li>
+        <li><a href="#" class="dept-link" data-dept="EEE">EEE</a></li>
+        <li><a href="#" class="dept-link" data-dept="CIVIL">CIVIL</a></li>
+      </ul>
+    </div>
+
+    <div class="content">
+      <h2>Catalogue Page</h2>
+      <p>The catalogue displays books available in each department.</p>
+
+      <table class="book-table">
+        <thead>
+          <tr>
+            <th>Cover</th>
+            <th>Book Details</th>
+            <th>Price</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="catalogue-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

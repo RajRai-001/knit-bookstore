@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - KNIT Bookstore</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  
+
+  <style>
+    /* Inline adjustments for table and layout */
+    table, th, td {
+      border: 1px solid black;
+      border-collapse: collapse;
+      padding: 20px 35px;
+      text-align: center;
+    }
+
+    table {
+      width: 100%;
+      margin-top: 20px;
+      background-color: #fff;
+    }
+
+    th {
+      background-color: #FFA500;
+      font-weight: bold;
+    }
+
+    .total-row td {
+      background-color: #FFFACD;
+      font-weight: bold;
+      border-top: 2px solid black;
+    }
+
+    .content h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .empty-cart {
+      text-align: center;
+      padding: 50px;
+      color: #666;
+    }
+
+    .btn-reset {
+      padding: 10px 20px;
+      background-color: #FFB6C1;
+      border: 2px solid #000;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .btn-reset:hover {
+      background-color: #FF69B4;
+    }
+
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <a href="index.html" class="logo-link">
+      <div class="logo"></div>
+    </a>
+    <div class="header-title">KAMLA NEHRU INSTITUTE OF TECHNOLOGY</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="registration.html">Registration</a>
+    <a href="catalogue.html">Catalogue</a>
+    <a class="active" href="cart.html">Cart</a>
+  </nav>
+
+  <!-- Main Container -->
+  <div class="main">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <a href="#">CSE</a>
+      <a href="#">ECE</a>
+      <a href="#">EEE</a>
+      <a href="#">CIVIL</a>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <h2>Cart Page</h2>
+      <p style="text-align:center;">The cart page displays all the books you have added to your shopping list.</p>
+
+      <!-- Dynamic cart table rendered via JS -->
+      <div id="cart-content"></div>
+    </div>
+  </div>
+</body>
+</html>
